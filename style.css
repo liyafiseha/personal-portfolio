@@ -347,4 +347,20 @@ body.dark-mode .section-intro {
     .contact-form {
         padding: 20px;
     }
+    .project-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    cursor: pointer;
+}
+
+.project-link:hover h3 {
+    color: #2563a6;
+}
+
+.open-project {
+    color: #2563a6;
+    font-weight: bold;
+    margin-top: 15px;
+}
 }
