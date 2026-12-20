@@ -407,4 +407,14 @@ body.dark-mode .section-intro {
     transform: translateY(-3px);
     text-shadow: 0 3px 12px rgba(37, 99, 166, 0.25);
 }
+/* Button Hover Effect */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.5);
+    filter: brightness(1.15);
+}
 }
